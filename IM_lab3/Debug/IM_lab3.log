@@ -1,0 +1,5 @@
+﻿  Source.cpp
+C:\Users\Анна\Desktop\7 семестр\IM_lab3\Source.cpp(4,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+C:\Users\Анна\Desktop\7 семестр\IM_lab3\Source.cpp(32,47): warning C4244: =: преобразование "double" в "int", возможна потеря данных
+C:\Users\Анна\Desktop\7 семестр\IM_lab3\Source.cpp(92,27): warning C4244: =: преобразование "double" в "int", возможна потеря данных
+  IM_lab3.vcxproj -> C:\Users\Анна\Desktop\7 семестр\IM_lab3\Debug\IM_lab3.exe
